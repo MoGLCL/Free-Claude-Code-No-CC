@@ -1,0 +1,17 @@
+﻿{
+    "apiKeyHelper":  "echo fe_oa_66e63fe6f7660c2a96734361735bef7989b23f2ce12016dd",
+    "env":  {
+                "ANTHROPIC_API_KEY":  "fe_oa_66e63fe6f7660c2a96734361735bef7989b23f2ce12016dd",
+                "ANTHROPIC_AUTH_TOKEN":  "fe_oa_66e63fe6f7660c2a96734361735bef7989b23f2ce12016dd",
+                "ANTHROPIC_BASE_URL":  "https://cc.freemodel.dev",
+                "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC":  "1"
+            },
+    "permissions":  {
+                        "allow":  [
+
+                                  ],
+                        "deny":  [
+
+                                 ]
+                    }
+}

@@ -1,0 +1,13 @@
+{
+  "apiKeyHelper": "echo API_Key",
+  "env": {
+    "ANTHROPIC_API_KEY": "API_Key",
+    "ANTHROPIC_AUTH_TOKEN": "API_Key",
+    "ANTHROPIC_BASE_URL": "https://cc.freemodel.dev",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "permissions": {
+    "allow": [],
+    "deny": []
+  }
+}
